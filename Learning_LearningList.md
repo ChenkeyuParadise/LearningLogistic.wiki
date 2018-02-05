@@ -8,7 +8,7 @@
 ### 学习列表
 [一、为什么要学习](https://github.com/ChenkeyuParadise/LearningLogistic/wiki)
 
-二、工具类软件学习
-[1、GIT](https://github.com/ChenkeyuParadise/LearningLogistic/wiki)   
-[2、PYTHON]()
-[3、TENSORFLOW]()
+二、工具类软件学习   
+[1、GIT](https://github.com/ChenkeyuParadise/LearningLogistic/wiki)     
+[2、PYTHON]()    
+[3、TENSORFLOW]()    
