@@ -14,4 +14,5 @@
 二、工具类软件学习   
 [1、GIT](https://github.com/ChenkeyuParadise/LearningLogistic/wiki/BaseLearning_HowToUseGit)     
 [2、PYTHON]()    
+![](http://upload.chinaz.com/2017/0724/6363649093984069617731410.jpeg)    
 [3、TENSORFLOW]()    
