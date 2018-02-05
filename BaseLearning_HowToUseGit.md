@@ -1,6 +1,7 @@
-### 用处
-GIT有什么用处?
-作为笔记本记录自己的思想，学习沉淀只是，git本身有检索功能，
+### GIT有什么用处?
+1、作为笔记本记录自己的思想，学习沉淀知识，git本身有检索功能，以及自带云端存储功能。    
+2、一些轻量级代码存放工具，最重要的方便管理代码的迭代和修改。    
+3、因为GIHUB本身开源，所以对于有些私有数据可以用压缩加密的方式去处理，也可以使用其它GIT工具。     
 
 ## 内容
 #### 1） 课程概况
@@ -15,7 +16,6 @@ GIT有什么用处?
 * project用git初始化（只需在第一次提交git这么做）
    * git init
 作用：初始化项目，刚开始初始化项目的时候使用,在执行目录会生成.git文件夹.  
-         ![git_add](http://aligitlab.oss-cn-hangzhou-zmf.aliyuncs.com/uploads/keyu.cky/By_Course_Outline-Summary/85e7730b8f/git_add.jpg)
 * 添加本地文件受git管理
    * git add file
    * 作用：添加文件到暂存区,文件的此时刻更改记录将记录到暂存区。
