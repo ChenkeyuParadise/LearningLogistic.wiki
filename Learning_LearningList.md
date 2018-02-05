@@ -9,6 +9,6 @@
 [一、为什么要学习](https://github.com/ChenkeyuParadise/LearningLogistic/wiki)
 
 二、工具类软件学习   
-[1、GIT](https://github.com/ChenkeyuParadise/LearningLogistic/wiki)     
+[1、GIT](https://github.com/ChenkeyuParadise/LearningLogistic/wiki/BaseLearning_HowToUseGit)     
 [2、PYTHON]()    
 [3、TENSORFLOW]()    
