@@ -1,9 +1,12 @@
 ### TUTORIAL网站
-主流语言离线函数帮助文档：  
+集成离线函数帮助文档：  
 [http://devdocs.io/offline](http://devdocs.io/offline)   
 
 ### 学习心得
-所有的工具类软件都对应官网提供的材料和自己搜索的教程去学习掌握，熟能生巧。
+所有的工具类软件都对应官网提供的材料和自己搜索的教程去学习掌握，熟能生巧，积累一些辅助网站。    
+1、云笔记（ONENOTE，用于备忘，计划，速记）   
+2、网站收藏功能（CHROME的收藏功能，绑定账号）  
+
 
 ### 学习列表
 [一、为什么要学习](https://github.com/ChenkeyuParadise/LearningLogistic/wiki)
