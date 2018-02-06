@@ -18,8 +18,10 @@
 二、工具类软件学习   
 [1、GIT](https://github.com/ChenkeyuParadise/LearningLogistic/wiki/BaseLearning_HowToUseGit)     
 学习目标：    
-（1）｀掌握MARKDOWN标记语言来写笔记及心得，参考相关[[MARKDOWN TUTORIAL]](http://devdocs.io/markdown/#overview)｀       
-（2）｀GIT基本提交code的功能，提交目前你正在开发的代码到你个人新建GIT项目中｀   
+（1）掌握MARKDOWN标记语言来写笔记及心得   
+参考相关[[MARKDOWN TUTORIAL]](http://devdocs.io/markdown/#overview)及本WIKI的格式方式。       
+（2）GIT基本提交code的功能，提交目前你正在开发的代码到你个人新建GIT项目中        
+
 [2、PYTHON]()    
 ![](http://upload.chinaz.com/2017/0724/6363649093984069617731410.jpeg)    
 [3、TENSORFLOW]()    
