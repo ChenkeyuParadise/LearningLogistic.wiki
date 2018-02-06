@@ -1,8 +1,7 @@
 ### TUTORIAL网站
 集成离线函数帮助文档：  
 [http://devdocs.io/offline](http://devdocs.io/offline)  
-知乎：   
-[https://www.zhihu.com](https://www.zhihu.com)    
+  
 
 ### 学习心得
 所有的工具类软件都对应官网提供的材料和自己搜索的教程去学习掌握，熟能生巧，积累一些辅助网站。    
