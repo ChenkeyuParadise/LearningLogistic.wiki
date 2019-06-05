@@ -1,5 +1,8 @@
+### 功能：
 
-算法样例：  
+基础的统计数据
+
+### 算法样例：  
 
 ```
 papa=pd.read_csv(input_r, sep='\t', index_col=False, names=range(8), dtype ={3: float}
